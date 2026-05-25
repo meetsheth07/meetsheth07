@@ -59,7 +59,7 @@
 
 ## 📈 DSA & Coding Profiles
 
-* 🔗 Codeforces: https://codeforces.com/profile/MSDHONI07
+* 🔗 CodeChef: https://www.codechef.com/users/meet_sheth_44
 * 🔗 LeetCode: https://leetcode.com/u/shethmeet_05/
 
 ---

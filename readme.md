@@ -66,7 +66,7 @@
 
 * 📌 Strengthening **DSA & problem-solving skills** for technical interviews
 * 📌 Developing **real-world full-stack applications** with scalable architecture
-* 📌 Advancing knowledge in **Machine Learning, Deep Learning, and Computer Vision**
+* 📌 Advancing knowledge in **Machine Learning, Deep Learning**
 * 📌 Exploring integration of **AI with web applications (AI-powered products)**
 
 ---

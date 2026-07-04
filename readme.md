@@ -41,8 +41,6 @@
 ### 📊 AI / ML
 
 * Machine Learning
-* Deep Learning
-* Computer Vision
 * NumPy, Pandas, Matplotlib
 * Scikit-learn
 

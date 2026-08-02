@@ -20,7 +20,6 @@
 ### 💻 Programming Languages
 
 * C++
-* Java
 * Python
 * JavaScript
 
@@ -66,7 +65,6 @@
 
 * 📌 Strengthening **DSA & problem-solving skills** for technical interviews
 * 📌 Developing **real-world full-stack applications** with scalable architecture
-* 📌 Advancing knowledge in **Machine Learning, Deep Learning**
 * 📌 Exploring integration of **AI with web applications (AI-powered products)**
 
 ---
@@ -76,8 +74,6 @@
 I’m always open to collaborating on:
 
 * 🚀 Full-stack web development projects (MERN)
-* 🤖 Machine Learning / AI-based applications
-* 📊 Data analysis and visualization projects
 * 🧠 Innovative ideas that solve real-world problems
 
 If you have something interesting to build, feel free to reach out!
